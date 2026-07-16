@@ -10,7 +10,7 @@ aiofiles==25.1.0
     # via aioboto3
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.13.4
+aiohttp==3.14.1
     # via
     #   aiobotocore
     #   discord-py
@@ -96,7 +96,7 @@ comm==0.2.3
     # via ipykernel
 contourpy==1.3.3
     # via matplotlib
-cryptography==46.0.7
+cryptography==48.0.1
     # via
     #   google-auth
     #   pyjwt
@@ -227,7 +227,7 @@ huggingface-hub==1.10.2
     # via tokenizers
 identify==2.6.15
     # via pre-commit
-idna==3.11
+idna==3.15
     # via
     #   anyio
     #   httpx
@@ -269,7 +269,7 @@ kiwisolver==1.4.9
     # via matplotlib
 kubernetes==31.0.0
     # via onyx
-litellm==1.81.6
+litellm==1.94.0.dev2
     # via onyx
 mako==1.3.11
     # via alembic
@@ -285,7 +285,7 @@ matplotlib-inline==0.2.1
     # via
     #   ipykernel
     #   ipython
-mcp==1.27.0
+mcp==1.28.1
     # via claude-agent-sdk
 mdurl==0.1.2
     # via markdown-it-py
@@ -406,7 +406,7 @@ pydantic==2.11.7
     #   pydantic-settings
 pydantic-core==2.33.2
     # via pydantic
-pydantic-settings==2.12.0
+pydantic-settings==2.14.2
     # via mcp
 pygments==2.20.0
     # via
@@ -414,7 +414,7 @@ pygments==2.20.0
     #   ipython-pygments-lexers
     #   pytest
     #   rich
-pyjwt==2.12.0
+pyjwt==2.13.0
     # via mcp
 pyparsing==3.2.5
     # via matplotlib
@@ -443,7 +443,7 @@ python-dotenv==1.2.2
     #   litellm
     #   pydantic-settings
     #   pytest-dotenv
-python-multipart==0.0.26
+python-multipart==0.0.31
     # via mcp
 pytokens==0.4.1
     # via black
@@ -512,7 +512,7 @@ sse-starlette==3.0.3
     # via mcp
 stack-data==0.6.3
     # via ipython
-starlette==0.49.3
+starlette==1.3.1
     # via
     #   fastapi
     #   mcp
@@ -527,7 +527,7 @@ tokenizers==0.22.2
     # via
     #   cohere
     #   litellm
-tornado==6.5.5
+tornado==6.5.7
     # via
     #   ipykernel
     #   jupyter-client
@@ -595,7 +595,7 @@ typing-inspection==0.4.2
     #   pydantic-settings
 tzdata==2025.2 ; sys_platform == 'win32'
     # via faker
-urllib3==2.6.3
+urllib3==2.7.0
     # via
     #   botocore
     #   kubernetes
